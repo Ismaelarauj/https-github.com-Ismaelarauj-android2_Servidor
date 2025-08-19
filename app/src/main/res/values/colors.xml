@@ -1,0 +1,10 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gradient_start">#FFBB86FC</color>
+    <color name="gradient_end">#FFFFE082</color>
+    <color name="button_gradient_start">#FF6200EE</color>
+    <color name="button_gradient_end">#FFBB86FC</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_hint">#757575</color>
+</resources>

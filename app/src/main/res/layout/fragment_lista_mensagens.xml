@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_background"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/titulo_lista"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="@string/titulo_lista"
+        android:textSize="24sp"
+        android:textColor="@color/white"
+        android:fontFamily="@font/roboto_slab"
+        android:gravity="center"
+        android:paddingBottom="16dp"
+        android:animation="@anim/float_animation" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btn_add_mensagem"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="@string/adicionar_mensagem_description"
+        android:src="@drawable/ic_add"
+        app:backgroundTint="@color/button_gradient_start"
+        app:fabSize="normal"
+        android:animation="@anim/float_animation" />
+
+    <ListView
+        android:id="@+id/list_mensagens"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:divider="@null"
+        android:dividerHeight="8dp"
+        android:background="@android:color/transparent"
+        android:animation="@anim/fade_in" />
+
+    <TextView
+        android:id="@+id/empty_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/empty_list_message"
+        android:textColor="@color/text_hint"
+        android:textSize="16sp"
+        android:fontFamily="@font/roboto_slab"
+        android:gravity="center"
+        android:visibility="gone" />
+
+    <ImageButton
+        android:id="@+id/next_page_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"
+        android:src="@drawable/ic_arrow_forward"
+        android:background="@null"
+        android:contentDescription="Próxima página"
+        android:animation="@anim/fade_in" />
+</LinearLayout>

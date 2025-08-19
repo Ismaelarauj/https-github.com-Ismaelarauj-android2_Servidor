@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Mensagens do Dia</string>
+    <string name="mensagem_hint">Escreva uma mensagem inspiradora</string>
+    <string name="autor_hint">Nome do autor</string>
+    <string name="salvar">Salvar Mensagem</string>
+    <string name="adicionar_mensagem">Adicionar Nova Mensagem</string>
+    <string name="adicionar_mensagem_description">Botão para adicionar uma nova mensagem</string>
+    <string name="success_message">Mensagem cadastrada com sucesso!</string>
+    <string name="error_message">Erro ao cadastrar a mensagem. Tente novamente.</string>
+    <string name="empty_message_error">Por favor, preencha a mensagem e o autor.</string>
+    <string name="titulo_lista">Mensagens de Fé e Motivação</string>
+    <string name="titulo_cadastro">Crie uma Mensagem Inspiradora</string>
+    <string name="empty_list_message">Nenhuma mensagem disponível. Adicione uma nova mensagem!</string>
+    <string name="atualizar">Atualizar</string>
+
+</resources>
